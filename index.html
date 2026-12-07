@@ -13,8 +13,9 @@
     <div class="container nav">
       <a class="brand" href="#home">MARS EXPRESS<small>SHOP TODAY. SMILE TOMORROW.</small></a>
       <nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#catalogue">Shop Collections</a><a href="#about">About Us</a><a href="#ordering">How to Order</a><a href="#contact">Contact</a>
-        <button type="button" class="account-nav" data-dialog="customer-login">Customer Log In</button>
-        <button type="button" class="account-nav account-join" data-dialog="membership">Become a Member</button>
+        <button type="button" class="account-nav" id="login-nav" data-dialog="customer-login">Customer Log In</button>
+        <button type="button" class="account-nav account-join" id="join-nav" data-dialog="membership">Become a Member</button>
+      <button type="button" class="account-nav" id="profile-nav" data-dialog="customer-profile" hidden>My Account</button>
       </nav>
       <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
     </div>
@@ -55,42 +56,52 @@
   </div><div class="copyright">© <span id="year"></span> MARS Express. All rights reserved.</div></div></footer>
   <a class="whatsapp" id="floatingWhatsApp" href="#" target="_blank" rel="noopener">☏ WhatsApp Us</a>
   <dialog class="account-dialog" id="customer-login" aria-labelledby="customer-login-title">
-    <form method="dialog" class="account-form" data-status="Customer login is unavailable until the account service is connected.">
+    <form method="dialog" class="account-form">
       <button type="button" class="account-close" aria-label="Close form">×</button>
       <h2 id="customer-login-title">Customer Log In</h2>
-      <p class="account-note">Preview only. Please use sample details.</p>
-      <label>Email address<input type="email" autocomplete="email" required></label>
-      <label>Password<input type="password" autocomplete="current-password" required></label>
+      <p class="account-note">Enter your membership email and password.</p>
+      <label>Email address<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+      <label>Password<input type="password" name="password" autocomplete="current-password" maxlength="128" required></label>
       <button type="button" class="account-link" data-dialog="password-reset">Forgot Password?</button>
       <button type="submit" class="btn">Log In</button>
       <p class="account-status" role="status"></p>
     </form>
   </dialog>
   <dialog class="account-dialog" id="membership" aria-labelledby="membership-title">
-    <form method="dialog" class="account-form" data-status="Membership registration is unavailable until the account service is connected.">
+    <form method="dialog" class="account-form">
       <button type="button" class="account-close" aria-label="Close form">×</button>
       <h2 id="membership-title">Become a Member</h2>
-      <p class="account-note">Preview only. Please use sample details.</p>
-      <label>Name<input type="text" autocomplete="name" required></label>
-      <label>Phone<input type="tel" autocomplete="tel" required></label>
-      <label>Email<input type="email" autocomplete="email" required></label>
-      <label>Birth Date<input type="date" autocomplete="bday" required></label>
-      <label>Create Password<input type="password" autocomplete="new-password" minlength="8" required></label>
+      <p class="account-note">Create your MARS Express membership.</p>
+      <label>Name<input type="text" name="name" autocomplete="name" maxlength="100" required></label>
+      <label>Phone<input type="tel" name="phone" autocomplete="tel" placeholder="+8801XXXXXXXXX" maxlength="24" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+      <label>Birth Date<input type="date" name="birth_date" autocomplete="bday" min="1900-01-01" required></label>
+      <label>Create Password<input type="password" name="password" autocomplete="new-password" minlength="12" maxlength="128" required></label>
       <button type="submit" class="btn">Create Account</button>
       <p class="account-status" role="status"></p>
     </form>
   </dialog>
   <dialog class="account-dialog" id="password-reset" aria-labelledby="password-reset-title">
-    <form method="dialog" class="account-form" data-status="Password reset is unavailable until the account service is connected.">
+    <form method="dialog" class="account-form">
       <button type="button" class="account-close" aria-label="Close form">×</button>
       <h2 id="password-reset-title">Forgot Password?</h2>
-      <p class="account-note">Preview only. Please use a sample email address.</p>
-      <label>Email<input type="email" autocomplete="email" required></label>
-      <button type="submit" class="btn">Send Reset Link</button>
+      <p class="account-note">Automatic password reset is not available yet. Please contact MARS Express support for assistance.</p>
+      <a class="btn" href="https://wa.me/601124291373" target="_blank" rel="noopener">Contact Support</a>
       <button type="button" class="account-link" data-dialog="customer-login">Back to Log In</button>
       <p class="account-status" role="status"></p>
     </form>
   </dialog>
+  <dialog class="account-dialog" id="customer-profile" aria-labelledby="customer-profile-title">
+    <form method="dialog" class="account-form">
+      <button type="button" class="account-close" aria-label="Close form">×</button>
+      <h2 id="customer-profile-title">My Account</h2>
+      <p class="account-note">Your MARS Express membership details.</p>
+      <dl id="profile-details" class="profile-details"></dl>
+      <button type="submit" class="btn">Log Out</button>
+      <p class="account-status" role="status"></p>
+    </form>
+  </dialog>
   <script src="assets/js/app.js"></script>
+  <script src="assets/js/auth.js"></script>
 </body>
 </html>
