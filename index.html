@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop authentic fashion, shoes, bags, watches and beauty products from Malaysia with MARS Express. Delivery to Bangladesh." />
+  <title>MARS Express | Malaysia to Bangladesh Personal Shopper</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="topbar">MALAYSIA TO BANGLADESH · AUTHENTIC PRODUCTS · PERSONAL SHOPPING MADE EASY</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">MARS EXPRESS<small>SHOP TODAY. SMILE TOMORROW.</small></a>
+      <nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#catalogue">Shop Collections</a><a href="#about">About Us</a><a href="#ordering">How to Order</a><a href="#contact">Contact</a>
+        <button type="button" class="account-nav" data-dialog="customer-login">Customer Log In</button>
+        <button type="button" class="account-nav account-join" data-dialog="membership">Become a Member</button>
+      </nav>
+      <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home"><div class="container"><div class="hero-content">
+      <div class="eyebrow">Your trusted personal shopper in Malaysia</div>
+      <h1>Discover more.<br>Shop with confidence.</h1>
+      <p>Explore fashion, footwear, watches, beauty and lifestyle collections from Malaysia's favourite brands — delivered to Bangladesh.</p>
+      <a class="btn btn-light" href="#catalogue">EXPLORE THE CATALOGUE</a>
+    </div></div></section>
+    <div class="container trust">
+      <div><strong>Authenticity First</strong>Genuine products, carefully sourced</div>
+      <div><strong>Malaysia Based</strong>Shopping directly from Malaysia</div>
+      <div><strong>Since June 2020</strong>Personal shopping experience</div>
+      <div><strong>Personal Support</strong>We're here to help</div>
+    </div>
+    <section id="catalogue"><div class="container">
+      <div class="section-head"><div class="eyebrow">Curated for you</div><h2>Explore Our Collections</h2><p>Browse the categories and ask us for the latest availability and BDT price.</p></div>
+      <div class="toolbar"><div class="filters" id="filters"></div><input class="search" id="search" type="search" placeholder="Search products or brands..." aria-label="Search catalogue"></div>
+      <div class="grid" id="productGrid"></div>
+    </div></section>
+    <section class="about" id="about"><div class="container about-grid">
+      <img class="about-img" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1100&q=85" alt="Modern fashion store interior" loading="lazy">
+      <div class="about-copy"><div class="eyebrow">The MARS Express story</div><h2>Your Malaysia shopping partner.</h2><p>MARS Express makes it easier for customers in Bangladesh to discover and shop products from Malaysia. From everyday fashion to premium accessories, we help you source the items you love with personal assistance throughout the process.</p><p>Our promise is simple: trusted service, clear communication and a shopping experience you can feel confident about.</p>
+        <div class="features"><div class="feature"><strong>Authenticity Guarantee</strong><span>We prioritise genuine products.</span></div><div class="feature"><strong>Careful Sourcing</strong><span>Shopping assistance from Malaysia.</span></div><div class="feature"><strong>Order Updates</strong><span>Stay informed as your order moves.</span></div><div class="feature"><strong>Direct Support</strong><span>Speak with our team on WhatsApp.</span></div></div>
+      </div>
+    </div></section>
+    <section id="ordering"><div class="container"><div class="section-head"><div class="eyebrow">Simple and convenient</div><h2>How to Order</h2><p>Your favourite Malaysian finds are just a message away.</p></div>
+      <div class="steps"><div class="step"><b>01</b><h3>Browse</h3><p>Explore our catalogue and choose the product you like.</p></div><div class="step"><b>02</b><h3>Enquire</h3><p>Send us the product name, photo or link on WhatsApp.</p></div><div class="step"><b>03</b><h3>Confirm</h3><p>We'll check availability and share the final price in BDT.</p></div><div class="step"><b>04</b><h3>Receive</h3><p>Confirm your order and we'll keep you updated on delivery.</p></div></div>
+    </div></section>
+    <section class="cta" id="contact"><div class="eyebrow">Let's find your next favourite</div><h2>Ready to start shopping?</h2><p>Tell us what you're looking for. We'll help you source it from Malaysia.</p><a class="btn btn-light" id="contactButton" href="#">CHAT WITH MARS EXPRESS</a></section>
+  </main>
+  <footer><div class="container"><div class="footer-grid">
+    <div><a class="brand" href="#home">MARS EXPRESS<small>SHOP TODAY. SMILE TOMORROW.</small></a><p>Your trusted Malaysia-based personal shopper, helping customers in Bangladesh shop authentic products with confidence.</p></div>
+    <div><h4>Explore</h4><div class="footer-links"><a href="#catalogue">Shop Collections</a><a href="#about">About Us</a><a href="#ordering">How to Order</a></div></div>
+    <div><h4>Get in touch</h4><div class="footer-links"><a href="https://wa.me/601124291373" target="_blank" rel="noopener">WhatsApp: +60 11-2429 1373</a><a href="https://www.facebook.com/marsexpressbd" target="_blank" rel="noopener">Facebook: MARS Express</a><a href="https://www.instagram.com/marsexpressbd/" target="_blank" rel="noopener">Instagram: @marsexpressbd</a></div></div>
+  </div><div class="copyright">© <span id="year"></span> MARS Express. All rights reserved.</div></div></footer>
+  <a class="whatsapp" id="floatingWhatsApp" href="#" target="_blank" rel="noopener">☏ WhatsApp Us</a>
+  <dialog class="account-dialog" id="customer-login" aria-labelledby="customer-login-title">
+    <form method="dialog" class="account-form" data-status="Customer login is unavailable until the account service is connected.">
+      <button type="button" class="account-close" aria-label="Close form">×</button>
+      <h2 id="customer-login-title">Customer Log In</h2>
+      <p class="account-note">Preview only. Please use sample details.</p>
+      <label>Email address<input type="email" autocomplete="email" required></label>
+      <label>Password<input type="password" autocomplete="current-password" required></label>
+      <button type="button" class="account-link" data-dialog="password-reset">Forgot Password?</button>
+      <button type="submit" class="btn">Log In</button>
+      <p class="account-status" role="status"></p>
+    </form>
+  </dialog>
+  <dialog class="account-dialog" id="membership" aria-labelledby="membership-title">
+    <form method="dialog" class="account-form" data-status="Membership registration is unavailable until the account service is connected.">
+      <button type="button" class="account-close" aria-label="Close form">×</button>
+      <h2 id="membership-title">Become a Member</h2>
+      <p class="account-note">Preview only. Please use sample details.</p>
+      <label>Name<input type="text" autocomplete="name" required></label>
+      <label>Phone<input type="tel" autocomplete="tel" required></label>
+      <label>Email<input type="email" autocomplete="email" required></label>
+      <label>Birth Date<input type="date" autocomplete="bday" required></label>
+      <label>Create Password<input type="password" autocomplete="new-password" minlength="8" required></label>
+      <button type="submit" class="btn">Create Account</button>
+      <p class="account-status" role="status"></p>
+    </form>
+  </dialog>
+  <dialog class="account-dialog" id="password-reset" aria-labelledby="password-reset-title">
+    <form method="dialog" class="account-form" data-status="Password reset is unavailable until the account service is connected.">
+      <button type="button" class="account-close" aria-label="Close form">×</button>
+      <h2 id="password-reset-title">Forgot Password?</h2>
+      <p class="account-note">Preview only. Please use a sample email address.</p>
+      <label>Email<input type="email" autocomplete="email" required></label>
+      <button type="submit" class="btn">Send Reset Link</button>
+      <button type="button" class="account-link" data-dialog="customer-login">Back to Log In</button>
+      <p class="account-status" role="status"></p>
+    </form>
+  </dialog>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
