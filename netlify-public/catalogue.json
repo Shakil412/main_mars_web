@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Everyday Fashion",
+    "brand": "ZARA · H&M · MANGO",
+    "category": "Fashion",
+    "description": "Explore the latest clothing and seasonal styles.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80",
+    "sku": "MARS-001",
+    "active": true
+  },
+  {
+    "name": "Sneakers & Sportswear",
+    "brand": "NIKE · ADIDAS · NEW BALANCE",
+    "category": "Shoes",
+    "description": "Fresh footwear and activewear collections.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+    "sku": "MARS-002",
+    "active": true
+  },
+  {
+    "name": "Designer Bags",
+    "brand": "GUCCI · LOUIS VUITTON · DIOR",
+    "category": "Bags",
+    "description": "Ask us about available styles and colours.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+    "sku": "MARS-003",
+    "active": true
+  },
+  {
+    "name": "Watches & Timepieces",
+    "brand": "ROLEX · TUDOR · SEIKO",
+    "category": "Watches",
+    "description": "Discover classic, sporty and luxury watches.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=80",
+    "sku": "MARS-004",
+    "active": true
+  },
+  {
+    "name": "Beauty & Fragrance",
+    "brand": "DIOR · YSL · CHANEL",
+    "category": "Beauty",
+    "description": "Makeup, skincare and signature fragrances.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=80",
+    "sku": "MARS-005",
+    "active": true
+  },
+  {
+    "name": "Kids Collection",
+    "brand": "ZARA KIDS · H&M · SHEIN",
+    "category": "Kids",
+    "description": "Clothing, shoes and everyday essentials for kids.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=900&q=80",
+    "sku": "MARS-006",
+    "active": true
+  },
+  {
+    "name": "Premium Accessories",
+    "brand": "FASHION · LIFESTYLE",
+    "category": "Accessories",
+    "description": "Finishing touches for everyday style.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+    "sku": "MARS-007",
+    "active": true
+  },
+  {
+    "name": "Lifestyle & Home",
+    "brand": "SELECTED MALAYSIAN STORES",
+    "category": "Lifestyle",
+    "description": "Useful finds and thoughtful gifts.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80",
+    "sku": "MARS-008",
+    "active": true
+  },
+  {
+    "name": "Premium Menswear",
+    "brand": "MASSIMO DUTTI · BOSS · RALPH LAUREN",
+    "category": "Fashion",
+    "description": "Smart casual and elevated wardrobe essentials.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=900&q=80",
+    "sku": "MARS-009",
+    "active": true
+  }
+]

@@ -1,0 +1,19 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>MARS Express · Catalogue</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ef;color:#252420;font:15px/1.5 Arial}header,section,article{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{background:#23221e;color:white;padding:20px 6%}header strong{letter-spacing:2px}a{color:inherit}header a{margin-left:auto}main{max-width:1060px;margin:auto;padding:4vw}button,input,textarea{font:inherit;border:1px solid #dedad1;padding:10px 14px;border-radius:7px;background:white;color:inherit;max-width:100%}button{cursor:pointer}button:hover{border-color:#a98752}.dark{background:#252420;color:white}h1{font:normal 36px Georgia;margin:12px 0}small,label{color:#6c6455}article{padding:14px;background:white;border-bottom:1px solid #eee}article div{flex:1;min-width:120px;overflow-wrap:anywhere}img{width:64px;height:72px;object-fit:cover;border-radius:5px}#login,dialog{background:white;padding:28px;width:min(94%,520px);margin:6vh auto;border:0;border-radius:14px}dialog::backdrop{background:#17171088}label{display:block;margin:10px 0}label input:not([type=checkbox]),textarea{display:block;width:100%;color:black}details{margin:20px 0}summary{cursor:pointer}output{color:#995322;display:block;margin:12px 0}#search{flex:1;min-width:150px}#count{margin-right:auto}b{color:#20694f}i{color:#986730}
+</style>
+<header><strong>MARS EXPRESS</strong> / Admin <a href="/" target="_blank">View shop ↗</a><button hidden id=exit style="color:black">Sign out</button></header>
+<main><form id=login><small>STORE MANAGEMENT</small><h1>Product catalogue</h1><label>Admin key<input type=password required id=key autocomplete=current-password></label><button class=dark>Sign in</button></form>
+<output id=msg></output>
+<div hidden id=desk><section><h1 id=count></h1><button id=add class=dark>＋ Add product</button></section>
+<details><summary>Import products from CSV</summary><p><a href="/sample.csv" download>Download template</a> · Up to 100 rows. Matching SKUs replace existing products. Use true to publish or false to hide.</p><input type=file id=csv accept=".csv"><button id=load>Review import</button></details>
+<section><input id=search placeholder="Search name, SKU, brand or category"><button id=refresh>Refresh</button></section><br><div id=rows></div></div></main>
+<dialog id=modal><form id=editor><h1 id=heading></h1>
+<label>SKU · letters, numbers, _ or -<input name=sku required pattern="[A-Za-z0-9_\-]{1,40}"></label>
+<label>Product name<input name=name required></label><label>Brand<input name=brand></label><label>Category<input name=category required list=cats></label><datalist id=cats></datalist>
+<label>Price in BDT · leave blank for enquiry<input name=price type=number min=0 step=.01></label>
+<label>Image URL<input name=image placeholder="https://…"></label><label>Or upload a photo<input type=file id=file accept="image/*"></label>
+<label>Description<textarea name=description maxlength=1500></textarea></label>
+<label><input type=checkbox name=active checked> Show in shop</label><output id=err></output>
+<button class=dark id=save>Save product</button> <button type=button id=cancel>Cancel</button></form></dialog>
+<script src="/admin.js"></script></html>

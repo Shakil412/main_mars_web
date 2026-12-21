@@ -1,0 +1,9 @@
+name = "mars-catalogue"
+main = "catalogue.mjs"
+compatibility_date = "2025-06-01"
+[assets]
+directory = "./public"
+[[d1_databases]]
+binding = "DB"
+database_name = "mars-catalogue"
+database_id = "REPLACE_WITH_D1_ID"
